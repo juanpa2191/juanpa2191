@@ -66,18 +66,18 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| hoy | Commit [`90c5ab6`](https://github.com/juanpa2191/insumos/commit/90c5ab6bf206924e01bc192d0787bc31fee7f04d) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hoy | Commit [`512e710`](https://github.com/juanpa2191/juanpa2191/commit/512e710a9c4197ecfd58d68280d4dcfa0b32e709) 3D y serpiente propios armados con los commits en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`stats-2026`) |
+| hoy | Commit [`d6842f0`](https://github.com/juanpa2191/juanpa2191/commit/d6842f085ee7395cd20b1955816c29963c42586d) Actividad: revisar cada 15 minutos en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`stats-2026`) |
+| hoy | Commit [`777385e`](https://github.com/juanpa2191/juanpa2191/commit/777385ef87e9bafbfa9bfb5e8ff6ef4d7acd3d6f) Permite generar los gráficos desde la rama del PR, sin merge en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
+| hoy | Commit [`993a984`](https://github.com/juanpa2191/juanpa2191/commit/993a984e39e20e1090963a4ab7054c7e1aeae59e) Actividad: actualizar al recibir el aviso de push de otros repos en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`stats-2026`) |
+| hoy | Commit [`2e8a941`](https://github.com/juanpa2191/juanpa2191/commit/2e8a9414241107948019bd61013d00ab8c276b51) Arregla tarjeta de estadísticas y agrega actividad reciente de todos los… en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
+| hoy | Abrió el PR [#3 Gráficos con mis commits: calendario, horas, 3D y serpiente](https://github.com/juanpa2191/juanpa2191/pull/3) en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) |
 | hoy | Abrió el PR [#1 Avisar al perfil de GitHub en cada push](https://github.com/juanpa2191/insumos/pull/1) en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) |
 | hoy | Abrió el PR [#2 Tarjeta propia con las estadísticas de 2026](https://github.com/juanpa2191/juanpa2191/pull/2) en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) |
 | hoy | Abrió el PR [#1 Reorganiza README de perfil y mejora el dashboard](https://github.com/juanpa2191/juanpa2191/pull/1) en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) |
-| hoy | Commit [`9b2b47c`](https://github.com/juanpa2191/insumos/commit/9b2b47c0bf2adf5bc9bf06e6ea4f5d6305afb393) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| hoy | Commit [`60d3c52`](https://github.com/juanpa2191/insumos/commit/60d3c5200034c74a5faf890200ef3b1c874dea30) datos iniciales en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| hace 2 días | Commit [`d80ab5f`](https://github.com/juanpa2191/insumos/commit/d80ab5f27d51c7fd99e391a503fd2a69652cbc32) datos principales en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| hace 3 días | Commit [`9b47146`](https://github.com/juanpa2191/insumos/commit/9b47146e4fafc174afd00db03bdee6572466eda0) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| hace 3 días | Commit [`882b0ab`](https://github.com/juanpa2191/insumos/commit/882b0ab3afa5d23d436bba7df6391b6b7adf58bd) pruebas railway en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| hace 3 días | Commit [`8a3e277`](https://github.com/juanpa2191/insumos/commit/8a3e27765b4778ce5f948eeb2a3ff00cbed84e0d) se organizo el modulo dashboard y el ci y el cd en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| hace 3 días | Commit [`d383ecd`](https://github.com/juanpa2191/insumos/commit/d383ecd25092655800d5c21d4b7e95395238d85e) se organiza las fotos en los parametros en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| hace 4 días | Commit [`4de5837`](https://github.com/juanpa2191/insumos/commit/4de58375c8598e76cdb9a4b9ae22f6f1c1ef746a) modificacion compras y ventas en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| hace 8 días | Commit [`8ab48db`](https://github.com/juanpa2191/insumos/commit/8ab48db82cf54a6ff14101b01cc6ceaece5abee5) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| ayer | Commit [`9b2b47c`](https://github.com/juanpa2191/insumos/commit/9b2b47c0bf2adf5bc9bf06e6ea4f5d6305afb393) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| ayer | Commit [`60d3c52`](https://github.com/juanpa2191/insumos/commit/60d3c5200034c74a5faf890200ef3b1c874dea30) datos iniciales en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

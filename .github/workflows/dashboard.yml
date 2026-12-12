@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, readme-dashboard]
-    paths: [.github/workflows/dashboard.yml]
+    paths: [.github/workflows/dashboard.yml, scripts/stats.py]
 
 permissions:
   contents: write
@@ -20,6 +20,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Estadísticas del año
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          OUT_DIR: stats-out
+        run: python3 scripts/stats.py
+
       - name: Serpiente de contribuciones
         uses: Platane/snk@v3
         with:
@@ -38,7 +47,7 @@ jobs:
         run: |
           sudo chown -R "$USER" dist || true
           mkdir -p dist
-          cp profile-3d-contrib/*.svg dist/
+          cp profile-3d-contrib/*.svg stats-out/*.svg dist/
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4

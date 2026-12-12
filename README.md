@@ -36,31 +36,27 @@ También trabajo con SQL Server y Claude Code.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=juanpa2191&hide_border=true&background=00000000&ring=A594F9&fire=A594F9&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A594F9&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&locale=es" />
-  <img alt="Racha de contribuciones" src="https://streak-stats.demolab.com?user=juanpa2191&hide_border=true&background=00000000&ring=512BD4&fire=512BD4&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=512BD4&sideLabels=1F2328&dates=57606A&stroke=D0D7DE&locale=es" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-calendar-dark.svg" />
+  <img width="100%" alt="Calendario de mis commits del último año, con racha actual y más larga" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-calendar.svg" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=juanpa2191&theme=github_dark&utcOffset=-5" />
-  <img height="180" alt="Horas del día en que más hago commits" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=juanpa2191&theme=github&utcOffset=-5" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-hours-dark.svg" />
+  <img height="165" alt="A qué hora del día hago commits" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-hours.svg" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=juanpa2191&theme=github_dark" />
   <img height="180" alt="Repositorios por lenguaje" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=juanpa2191&theme=github" />
 </picture>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=juanpa2191&theme=github_dark" />
-  <img height="180" alt="Lenguajes con más commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=juanpa2191&theme=github" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-3d-dark.svg" />
+  <img width="100%" alt="Mis commits del último año en 3D" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-3d.svg" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/profile-night-view.svg" />
-  <img width="100%" alt="Contribuciones en 3D" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/profile-green-animate.svg" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-snake-dark.svg" />
+  <img width="100%" alt="Serpiente que se come los días en que hice commits" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-snake.svg" />
 </picture>
 
 </div>

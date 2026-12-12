@@ -78,6 +78,24 @@ def esc(text):
     return text[:72] + ("…" if len(text) > 72 else "")
 
 
+def full(repo, kind, obj, number):
+    """La API de eventos puede traer el PR o issue recortado: completa lo que falte."""
+    number = obj.get("number") or number
+    if obj.get("title") or not number or os.environ.get("EVENTS_FILE"):
+        return {**obj, "number": number}
+    try:
+        return get(f"/repos/{repo}/{kind}/{number}")
+    except (urllib.error.HTTPError, urllib.error.URLError):
+        return {**obj, "number": number}
+
+
+def item(repo, path, obj):
+    n = obj["number"]
+    href = obj.get("html_url") or f"https://github.com/{repo}/{path}/{n}"
+    title = esc(obj.get("title", ""))
+    return f"[#{n}{' ' + title if title else ''}]({href})"
+
+
 def describe(ev):
     repo = ev["repo"]["name"]
     url = f"https://github.com/{repo}"
@@ -101,22 +119,25 @@ def describe(ev):
         extra = f" y {n - 1} más" if n > 1 else ""
         return f"Commit {first}{extra} en {link} (`{branch}`)"
     if t == "PullRequestEvent":
-        pr = p["pull_request"]
-        action = {"opened": "Abrió", "closed": "Fusionó" if pr.get("merged") else "Cerró",
+        pr = full(repo, "pulls", p.get("pull_request") or {}, p.get("number"))
+        action = {"opened": "Abrió", "closed": "Fusionó" if pr.get("merged") or pr.get("merged_at") else "Cerró",
                   "reopened": "Reabrió"}.get(p.get("action"))
-        if action:
-            return f"{action} el PR [#{pr['number']} {esc(pr['title'])}]({pr['html_url']}) en {link}"
+        if action and pr.get("number"):
+            return f"{action} el PR {item(repo, 'pull', pr)} en {link}"
     if t == "IssuesEvent":
-        i = p["issue"]
+        i = full(repo, "issues", p.get("issue") or {}, None)
         action = {"opened": "Abrió", "closed": "Cerró", "reopened": "Reabrió"}.get(p.get("action"))
-        if action:
-            return f"{action} el issue [#{i['number']} {esc(i['title'])}]({i['html_url']}) en {link}"
+        if action and i.get("number"):
+            return f"{action} el issue {item(repo, 'issues', i)} en {link}"
     if t == "PullRequestReviewEvent":
-        pr = p["pull_request"]
-        return f"Revisó el PR [#{pr['number']} {esc(pr['title'])}]({pr['html_url']}) en {link}"
+        pr = full(repo, "pulls", p.get("pull_request") or {}, None)
+        if pr.get("number"):
+            return f"Revisó el PR {item(repo, 'pull', pr)} en {link}"
     if t == "ReleaseEvent" and p.get("action") == "published":
-        r = p["release"]
-        return f"Publicó la versión [{esc(r.get('name') or r['tag_name'])}]({r['html_url']}) de {link}"
+        r = p.get("release") or {}
+        tag = r.get("tag_name", "")
+        name = esc(r.get("name") or tag) or "nueva versión"
+        return f"Publicó la versión [{name}]({r.get('html_url') or url + '/releases/tag/' + tag}) de {link}"
     if t == "CreateEvent" and p.get("ref_type") == "repository":
         return f"Creó el repositorio {link}"
     if t == "ForkEvent":
@@ -127,7 +148,11 @@ def describe(ev):
 def build(events):
     lines = []
     for ev in events:
-        text = describe(ev)
+        try:
+            text = describe(ev)
+        except Exception as exc:  # un evento con formato inesperado no detiene el resto
+            print(f"Omitido {ev.get('type')}: {exc!r}", file=sys.stderr)
+            continue
         if text:
             lines.append(f"| {when(ev['created_at'])} | {text} |")
         if len(lines) >= MAX_ITEMS:

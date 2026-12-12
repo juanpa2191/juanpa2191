@@ -1,4 +1,8 @@
-# Juan Pablo Ospina Vivares
+<img src="https://capsule-render.vercel.app/api?type=waving&color=512BD4&height=190&section=header&text=Juan%20Pablo%20Ospina%20Vivares&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Full%20Stack%20Developer&descAlignY=56&descSize=18" width="100%" alt="Juan Pablo Ospina Vivares, Senior Full Stack Developer" />
+
+<a href="https://github.com/juanpa2191">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8268EC&vCenter=true&width=640&lines=M%C3%A1s+de+10+a%C3%B1os+construyendo+software+de+punta+a+punta;.NET+Core%2C+C%23+y+Azure+en+el+backend;Angular+y+React+en+el+frontend;Node.js%2C+NestJS+y+Python+en+mis+proyectos;Desarrollo+asistido+por+IA+con+Claude+Code" alt="Más de 10 años construyendo software. .NET Core, C# y Azure. Angular y React. Node.js, NestJS y Python. Desarrollo asistido por IA." />
+</a>
 
 Senior Full Stack Developer en Medellín, Colombia. Llevo más de diez años construyendo software para salud, banca y tecnología, principalmente con **.NET Core, C#, Azure, Angular y React**.
 
@@ -20,6 +24,8 @@ También trabajo con SQL Server y Claude Code.
 
 ## Actividad
 
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=juanpa2191&show_icons=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=A594F9&icon_color=A594F9&ring_color=A594F9&text_color=C9D1D9&locale=es" />
   <img height="165" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=juanpa2191&show_icons=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=512BD4&icon_color=512BD4&ring_color=512BD4&text_color=1F2328&locale=es" />
@@ -35,9 +41,39 @@ También trabajo con SQL Server y Claude Code.
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=juanpa2191&hide_border=true&area=true&radius=6&custom_title=Contribuciones%20del%20%C3%BAltimo%20mes&bg_color=00000000&color=C9D1D9&title_color=A594F9&line=A594F9&point=FFFFFF&area_color=A594F9" />
+  <img width="100%" alt="Gráfico de contribuciones del último mes" src="https://github-readme-activity-graph.vercel.app/graph?username=juanpa2191&hide_border=true&area=true&radius=6&custom_title=Contribuciones%20del%20%C3%BAltimo%20mes&bg_color=00000000&color=1F2328&title_color=512BD4&line=512BD4&point=1F2328&area_color=512BD4" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=juanpa2191&theme=github_dark&utcOffset=-5" />
+  <img height="180" alt="Horas del día en que más hago commits" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=juanpa2191&theme=github&utcOffset=-5" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=juanpa2191&theme=github_dark" />
+  <img height="180" alt="Repositorios por lenguaje" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=juanpa2191&theme=github" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=juanpa2191&theme=github_dark" />
+  <img height="180" alt="Lenguajes con más commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=juanpa2191&theme=github" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/main/profile-3d-contrib/profile-night-view.svg" />
+  <img width="100%" alt="Contribuciones en 3D" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/main/profile-3d-contrib/profile-green-animate.svg" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=juanpa2191&no-frame=true&no-bg=true&margin-w=10&column=-1&theme=darkhub" />
+  <img width="100%" alt="Trofeos de GitHub" src="https://github-profile-trophy.vercel.app/?username=juanpa2191&no-frame=true&no-bg=true&margin-w=10&column=-1&theme=flat" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/github-contribution-grid-snake-dark.svg" />
   <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/github-contribution-grid-snake.svg" />
 </picture>
+
+</div>
 
 ### Lo último que hice en GitHub
 
@@ -65,3 +101,5 @@ Ingeniero de Sistemas del ITM (2026). Certificado por Anthropic en *Claude 101* 
 ## Contacto
 
 Escríbeme a [juanpa2191@hotmail.com](mailto:juanpa2191@hotmail.com) o búscame en [LinkedIn](https://www.linkedin.com/in/juan-pablo-ospina-vivares-492584112/).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=512BD4&height=110&section=footer" width="100%" alt="" />

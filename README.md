@@ -68,7 +68,20 @@ También trabajo con SQL Server y Claude Code.
 ### Lo último que hice en GitHub
 
 <!--ACTIVITY:START-->
-_La actividad aparecerá aquí después de la primera ejecución del workflow._
+| Cuándo | Qué |
+|---|---|
+| hoy | Abrió el PR [#1 Reorganiza README de perfil y mejora el dashboard](https://github.com/juanpa2191/juanpa2191/pull/1) en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) |
+| hoy | Commit [`9b2b47c`](https://github.com/juanpa2191/insumos/commit/9b2b47c0bf2adf5bc9bf06e6ea4f5d6305afb393) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hoy | Commit [`60d3c52`](https://github.com/juanpa2191/insumos/commit/60d3c5200034c74a5faf890200ef3b1c874dea30) datos iniciales en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| ayer | Commit [`d80ab5f`](https://github.com/juanpa2191/insumos/commit/d80ab5f27d51c7fd99e391a503fd2a69652cbc32) datos principales en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 3 días | Commit [`9b47146`](https://github.com/juanpa2191/insumos/commit/9b47146e4fafc174afd00db03bdee6572466eda0) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 3 días | Commit [`882b0ab`](https://github.com/juanpa2191/insumos/commit/882b0ab3afa5d23d436bba7df6391b6b7adf58bd) pruebas railway en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 3 días | Commit [`8a3e277`](https://github.com/juanpa2191/insumos/commit/8a3e27765b4778ce5f948eeb2a3ff00cbed84e0d) se organizo el modulo dashboard y el ci y el cd en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 3 días | Commit [`d383ecd`](https://github.com/juanpa2191/insumos/commit/d383ecd25092655800d5c21d4b7e95395238d85e) se organiza las fotos en los parametros en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 4 días | Commit [`4de5837`](https://github.com/juanpa2191/insumos/commit/4de58375c8598e76cdb9a4b9ae22f6f1c1ef746a) modificacion compras y ventas en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 8 días | Commit [`8ab48db`](https://github.com/juanpa2191/insumos/commit/8ab48db82cf54a6ff14101b01cc6ceaece5abee5) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 9 días | Commit [`53bf583`](https://github.com/juanpa2191/insumos/commit/53bf583feb45fdd4aa8c0bf4a3ff16681498df34) modulo ventas en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 8 días | Commit [`d05b49c`](https://github.com/juanpa2191/insumos/commit/d05b49c70d290fb52b1b6f13788dbe7ae1a0b196) nota credito nota debito en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

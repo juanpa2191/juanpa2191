@@ -73,7 +73,7 @@ También trabajo con SQL Server y Claude Code.
 | hoy | Abrió el PR [#1 Reorganiza README de perfil y mejora el dashboard](https://github.com/juanpa2191/juanpa2191/pull/1) en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) |
 | hoy | Commit [`9b2b47c`](https://github.com/juanpa2191/insumos/commit/9b2b47c0bf2adf5bc9bf06e6ea4f5d6305afb393) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | hoy | Commit [`60d3c52`](https://github.com/juanpa2191/insumos/commit/60d3c5200034c74a5faf890200ef3b1c874dea30) datos iniciales en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| ayer | Commit [`d80ab5f`](https://github.com/juanpa2191/insumos/commit/d80ab5f27d51c7fd99e391a503fd2a69652cbc32) datos principales en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| hace 2 días | Commit [`d80ab5f`](https://github.com/juanpa2191/insumos/commit/d80ab5f27d51c7fd99e391a503fd2a69652cbc32) datos principales en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | hace 3 días | Commit [`9b47146`](https://github.com/juanpa2191/insumos/commit/9b47146e4fafc174afd00db03bdee6572466eda0) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | hace 3 días | Commit [`882b0ab`](https://github.com/juanpa2191/insumos/commit/882b0ab3afa5d23d436bba7df6391b6b7adf58bd) pruebas railway en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | hace 3 días | Commit [`8a3e277`](https://github.com/juanpa2191/insumos/commit/8a3e27765b4778ce5f948eeb2a3ff00cbed84e0d) se organizo el modulo dashboard y el ci y el cd en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |

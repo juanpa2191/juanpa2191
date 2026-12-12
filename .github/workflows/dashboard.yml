@@ -2,11 +2,11 @@ name: Generar gráficos del dashboard
 
 on:
   schedule:
-    - cron: "41 */12 * * *"
+    - cron: "41 */3 * * *"   # cada 3 horas
   workflow_dispatch:
   push:
     branches: [main, stats-2026]
-    paths: [.github/workflows/dashboard.yml, scripts/stats.py]
+    paths: [.github/workflows/dashboard.yml, scripts/stats.py, scripts/commits_charts.py]
 
 permissions:
   contents: write
@@ -22,6 +22,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Conserva lo que ya está publicado (el README de main puede seguir usándolo).
+      - name: Traer lo publicado
+        uses: actions/checkout@v4
+        with:
+          ref: output
+          path: dist
+        continue-on-error: true
+
       - name: Estadísticas del año
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -29,25 +37,15 @@ jobs:
           OUT_DIR: stats-out
         run: python3 scripts/stats.py
 
-      - name: Serpiente de contribuciones
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#512BD4&color_dots=#ebedf0,#d9d2fb,#b3a4f6,#8268ec,#512BD4
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#A594F9&color_dots=#161b22,#2e2459,#4a3a96,#7560dc,#A594F9
-
-      - name: Contribuciones en 3D
-        uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Calendario y horas de commits
         env:
-          GITHUB_TOKEN: ${{ secrets.ACTIVITY_TOKEN || secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Reunir archivos
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          OUT_DIR: dist
         run: |
-          sudo chown -R "$USER" dist || true
-          mkdir -p dist
-          cp profile-3d-contrib/*.svg stats-out/*.svg dist/
+          python3 scripts/commits_charts.py
+          cp stats-out/*.svg dist/
+          rm -rf dist/.git
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4

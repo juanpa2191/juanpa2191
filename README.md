@@ -49,6 +49,16 @@ También trabajo con SQL Server y Claude Code.
   <img height="180" alt="Repositorios por lenguaje" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=juanpa2191&theme=github" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-3d-dark.svg" />
+  <img width="100%" alt="Mis commits del último año en 3D" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-3d.svg" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-snake-dark.svg" />
+  <img width="100%" alt="Serpiente que se come los días en que hice commits" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/commits-snake.svg" />
+</picture>
+
 </div>
 
 ### Lo último que hice en GitHub

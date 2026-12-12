@@ -5,7 +5,7 @@ on:
     - cron: "41 */12 * * *"
   workflow_dispatch:
   push:
-    branches: [main, readme-dashboard]
+    branches: [main, stats-2026]
     paths: [.github/workflows/dashboard.yml, scripts/stats.py]
 
 permissions:

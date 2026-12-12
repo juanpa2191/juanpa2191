@@ -5,7 +5,7 @@ on:
     - cron: "17 * * * *"   # cada hora
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, readme-dashboard]
     paths: [scripts/activity.py, .github/workflows/activity.yml]
 
 permissions:

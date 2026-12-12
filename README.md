@@ -54,8 +54,8 @@ También trabajo con SQL Server y Claude Code.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/main/profile-3d-contrib/profile-night-view.svg" />
-  <img width="100%" alt="Contribuciones en 3D" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/main/profile-3d-contrib/profile-green-animate.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/profile-night-view.svg" />
+  <img width="100%" alt="Contribuciones en 3D" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/output/profile-green-animate.svg" />
 </picture>
 
 <picture>

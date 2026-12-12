@@ -2,10 +2,12 @@ name: Actualizar actividad reciente
 
 on:
   schedule:
-    - cron: "17 * * * *"   # cada hora
+    - cron: "*/15 * * * *"   # cada 15 minutos
   workflow_dispatch:
+  repository_dispatch:
+    types: [actividad]   # aviso de otros repos al hacer push (avisar-perfil.yml)
   push:
-    branches: [main, readme-dashboard]
+    branches: [main, stats-2026]
     paths: [scripts/activity.py, .github/workflows/activity.yml]
 
 permissions:
@@ -25,6 +27,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      # GitHub tarda en publicar el push en la lista de actividad: se le da un margen.
+      - name: Esperar a que GitHub registre el push
+        if: github.event_name == 'repository_dispatch'
+        run: sleep 90
 
       - name: Generar actividad
         env:

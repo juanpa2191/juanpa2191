@@ -41,11 +41,6 @@ También trabajo con SQL Server y Claude Code.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=juanpa2191&hide_border=true&area=true&radius=6&custom_title=Contribuciones%20del%20%C3%BAltimo%20mes&bg_color=00000000&color=C9D1D9&title_color=A594F9&line=A594F9&point=FFFFFF&area_color=A594F9" />
-  <img width="100%" alt="Gráfico de contribuciones del último mes" src="https://github-readme-activity-graph.vercel.app/graph?username=juanpa2191&hide_border=true&area=true&radius=6&custom_title=Contribuciones%20del%20%C3%BAltimo%20mes&bg_color=00000000&color=1F2328&title_color=512BD4&line=512BD4&point=1F2328&area_color=512BD4" />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=juanpa2191&theme=github_dark&utcOffset=-5" />
   <img height="180" alt="Horas del día en que más hago commits" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=juanpa2191&theme=github&utcOffset=-5" />
 </picture>
@@ -61,11 +56,6 @@ También trabajo con SQL Server y Claude Code.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juanpa2191/juanpa2191/main/profile-3d-contrib/profile-night-view.svg" />
   <img width="100%" alt="Contribuciones en 3D" src="https://raw.githubusercontent.com/juanpa2191/juanpa2191/main/profile-3d-contrib/profile-green-animate.svg" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=juanpa2191&no-frame=true&no-bg=true&margin-w=10&column=-1&theme=darkhub" />
-  <img width="100%" alt="Trofeos de GitHub" src="https://github-profile-trophy.vercel.app/?username=juanpa2191&no-frame=true&no-bg=true&margin-w=10&column=-1&theme=flat" />
 </picture>
 
 <picture>

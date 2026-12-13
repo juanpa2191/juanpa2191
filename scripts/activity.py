@@ -14,7 +14,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 USER = os.environ.get("GH_USER", "juanpa2191")
 TOKEN = os.environ.get("ACTIVITY_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
@@ -63,13 +63,15 @@ def push_commits(ev):
         return [(p.get("head", ""), "")]
 
 
+MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+TZ = timezone(timedelta(hours=-5))  # Bogotá
+
+
 def when(iso):
-    days = (datetime.now(timezone.utc) - datetime.fromisoformat(iso.replace("Z", "+00:00"))).days
-    if days <= 0:
-        return "hoy"
-    if days == 1:
-        return "ayer"
-    return f"hace {days} días"
+    """Fecha y hora fijas en hora de Colombia: "hoy" o "ayer" quedarían viejos en el README."""
+    t = datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ)
+    year = "" if t.year == datetime.now(TZ).year else f" {t.year}"
+    return f"{t.day} {MONTHS[t.month - 1]}{year}, {t:%H:%M}"
 
 
 def esc(text):

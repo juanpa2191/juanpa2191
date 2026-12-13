@@ -66,6 +66,8 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 13 dic, 01:41 | Commit [`3ad9b5c`](https://github.com/juanpa2191/juanpa2191/commit/3ad9b5cc428a5056f077144a55ddd70ee133ae1a) Merge pull request #4 from juanpa2191/fechas-actividad y 1 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
+| 12 dic, 23:28 | Commit [`0bdcbf4`](https://github.com/juanpa2191/insumos/commit/0bdcbf4ffab8f84426bcb8c69555d4ae5208af9f) Compras: lote escrito a mano toma los datos del lote ya recibido y costo… en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 11 dic, 23:55 | Commit [`5c1eb63`](https://github.com/juanpa2191/insumos/commit/5c1eb63d6a6a0a5bab489e7671235d23246feda2) titulo para movil y mejora en la vista del dashboard en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 13 dic, 01:40 | Abrió el PR [#4 Actividad: fecha y hora fijas en lugar de "hoy" o "ayer"](https://github.com/juanpa2191/juanpa2191/pull/4) en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) |
 | 11 dic, 23:41 | Commit [`6d216f9`](https://github.com/juanpa2191/insumos/commit/6d216f965696fba9935bbb255bf428422520d8f5) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
@@ -76,8 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 11 dic, 21:38 | Commit [`2c3e3f4`](https://github.com/juanpa2191/juanpa2191/commit/2c3e3f46f9170b393a61e102dde6d5c01a9d106b) Quita gráfico de actividad y trofeos: sus servicios públicos no responde… en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
 | 11 dic, 21:41 | Commit [`baf3177`](https://github.com/juanpa2191/juanpa2191/commit/baf3177160e8257fd6051229e064fdc3e2fb4dac) Merge pull request #1 from juanpa2191/readme-dashboard y 8 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
 | 11 dic, 20:12 | Commit [`2584352`](https://github.com/juanpa2191/insumos/commit/258435281af50d367d8cd2cb3f4b47feed8d2405) lectura de facturas por foto y XML, descuentos y sigla por proveedor en … en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| 11 dic, 22:13 | Commit [`d55123b`](https://github.com/juanpa2191/juanpa2191/commit/d55123bff0a4bc79f10ead5b1959c853f39a3699) Merge pull request #3 from juanpa2191/stats-2026 y 2 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
-| 11 dic, 21:58 | Commit [`12d03a2`](https://github.com/juanpa2191/juanpa2191/commit/12d03a299c7f8a5ffd95b6159c14b51697a6d3e3) Gráficos propios con los commits: calendario con rachas y horas del día en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`stats-2026`) |
 <!--ACTIVITY:END-->
 
 <br>

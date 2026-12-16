@@ -66,6 +66,7 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 15 dic, 01:01 | Commit [`38876bf`](https://github.com/juanpa2191/insumos/commit/38876bf847491065abb995a7d019210206def5e9) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 12 dic, 23:13 | Commit [`a072c10`](https://github.com/juanpa2191/insumos/commit/a072c1010ad89c4daafc98926446e93274836994) bagde push en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 13 dic, 01:41 | Commit [`3ad9b5c`](https://github.com/juanpa2191/juanpa2191/commit/3ad9b5cc428a5056f077144a55ddd70ee133ae1a) Merge pull request #4 from juanpa2191/fechas-actividad y 1 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
 | 12 dic, 23:28 | Commit [`0bdcbf4`](https://github.com/juanpa2191/insumos/commit/0bdcbf4ffab8f84426bcb8c69555d4ae5208af9f) Compras: lote escrito a mano toma los datos del lote ya recibido y costo… en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
@@ -77,7 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 11 dic, 21:43 | Commit [`b2e9ab5`](https://github.com/juanpa2191/juanpa2191/commit/b2e9ab59581b674e0d83addc84ee714e4b09b8d3) Tarjeta propia con las estadísticas del año en curso en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
 | 11 dic, 21:40 | Commit [`322dbcf`](https://github.com/juanpa2191/juanpa2191/commit/322dbcf8309eb7209782e0fa22a480fa11e52b22) Actividad: tolera eventos recortados de la API de GitHub en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
 | 11 dic, 21:38 | Commit [`2c3e3f4`](https://github.com/juanpa2191/juanpa2191/commit/2c3e3f46f9170b393a61e102dde6d5c01a9d106b) Quita gráfico de actividad y trofeos: sus servicios públicos no responde… en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
-| 11 dic, 21:41 | Commit [`baf3177`](https://github.com/juanpa2191/juanpa2191/commit/baf3177160e8257fd6051229e064fdc3e2fb4dac) Merge pull request #1 from juanpa2191/readme-dashboard y 8 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

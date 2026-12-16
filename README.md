@@ -66,6 +66,8 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 15 dic, 01:00 | Commit [`c41d693`](https://github.com/juanpa2191/insumos/commit/c41d69354858e892ec76e7fd3ef2744d97861989) Pagos a proveedores: pagos de las facturas de compra con sus soportes en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
+| 15 dic, 00:24 | Commit [`5a3f83d`](https://github.com/juanpa2191/insumos/commit/5a3f83db5fd1e9fda1fa9abed91475390f67d5bb) lectura de correo de facturacion en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 15 dic, 01:01 | Commit [`38876bf`](https://github.com/juanpa2191/insumos/commit/38876bf847491065abb995a7d019210206def5e9) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 12 dic, 23:13 | Commit [`a072c10`](https://github.com/juanpa2191/insumos/commit/a072c1010ad89c4daafc98926446e93274836994) bagde push en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 13 dic, 01:41 | Commit [`3ad9b5c`](https://github.com/juanpa2191/juanpa2191/commit/3ad9b5cc428a5056f077144a55ddd70ee133ae1a) Merge pull request #4 from juanpa2191/fechas-actividad y 1 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
@@ -76,8 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 11 dic, 23:40 | Commit [`69fb719`](https://github.com/juanpa2191/insumos/commit/69fb719bce1269315b3b5769681fc6835a4c5b64) Merge branch 'main' of https://github.com/juanpa2191/insumos y 1 más en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 11 dic, 21:54 | Commit [`dcc3db4`](https://github.com/juanpa2191/juanpa2191/commit/dcc3db4a0b2e9432dcf8ae2267d1dfb4f10d616e) Merge pull request #2 from juanpa2191/stats-2026 y 7 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
 | 11 dic, 21:43 | Commit [`b2e9ab5`](https://github.com/juanpa2191/juanpa2191/commit/b2e9ab59581b674e0d83addc84ee714e4b09b8d3) Tarjeta propia con las estadísticas del año en curso en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
-| 11 dic, 21:40 | Commit [`322dbcf`](https://github.com/juanpa2191/juanpa2191/commit/322dbcf8309eb7209782e0fa22a480fa11e52b22) Actividad: tolera eventos recortados de la API de GitHub en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
-| 11 dic, 21:38 | Commit [`2c3e3f4`](https://github.com/juanpa2191/juanpa2191/commit/2c3e3f46f9170b393a61e102dde6d5c01a9d106b) Quita gráfico de actividad y trofeos: sus servicios públicos no responde… en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`readme-dashboard`) |
 <!--ACTIVITY:END-->
 
 <br>

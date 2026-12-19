@@ -66,6 +66,7 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 18 dic, 21:30 | Commit [`5b3d9a5`](https://github.com/juanpa2191/Vet-schedule/commit/5b3d9a5f5a78a53cf32d4614896d6e4ccce47b1f) Ids UUID v7 en las tablas del dominio (ADR-0014) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 18 dic, 22:33 | Abrió el PR [#1 UUID v7 en todas las tablas de datos (ADR-0014)](https://github.com/juanpa2191/Vet-schedule/pull/1) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) |
 | 15 dic, 01:00 | Commit [`c41d693`](https://github.com/juanpa2191/insumos/commit/c41d69354858e892ec76e7fd3ef2744d97861989) Pagos a proveedores: pagos de las facturas de compra con sus soportes en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 15 dic, 00:24 | Commit [`5a3f83d`](https://github.com/juanpa2191/insumos/commit/5a3f83db5fd1e9fda1fa9abed91475390f67d5bb) lectura de correo de facturacion en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
@@ -77,7 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 13 dic, 01:40 | Abrió el PR [#4 Actividad: fecha y hora fijas en lugar de "hoy" o "ayer"](https://github.com/juanpa2191/juanpa2191/pull/4) en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) |
 | 11 dic, 23:41 | Commit [`6d216f9`](https://github.com/juanpa2191/insumos/commit/6d216f965696fba9935bbb255bf428422520d8f5) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 11 dic, 23:40 | Commit [`69fb719`](https://github.com/juanpa2191/insumos/commit/69fb719bce1269315b3b5769681fc6835a4c5b64) Merge branch 'main' of https://github.com/juanpa2191/insumos y 1 más en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| 11 dic, 21:54 | Commit [`dcc3db4`](https://github.com/juanpa2191/juanpa2191/commit/dcc3db4a0b2e9432dcf8ae2267d1dfb4f10d616e) Merge pull request #2 from juanpa2191/stats-2026 y 7 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

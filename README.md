@@ -66,6 +66,9 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 19 dic, 00:48 | Commit [`7d714fb`](https://github.com/juanpa2191/Vet-schedule/commit/7d714fbfcadf08c77a6cd724832baaf0a042bf2e) ADR-0009: base de la historia clínica en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
+| 19 dic, 02:12 | Commit [`59e744e`](https://github.com/juanpa2191/Vet-schedule/commit/59e744e236e3b4fe4af7bd090e776449283c56f8) feat: vacunación y fórmula médica en PDF (ADR-0011, ADR-0012) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
+| 19 dic, 00:08 | Commit [`24dae45`](https://github.com/juanpa2191/Vet-schedule/commit/24dae457e9ba9207614eff7d4eda484ab3eb929a) ADR-0006: catálogos de especies, razas y vacunas en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 18 dic, 22:45 | Commit [`e707b22`](https://github.com/juanpa2191/Vet-schedule/commit/e707b22f6408e3d252a2f0cd8959b1ee34843738) ADR-0005: clínica, alcance por clínica, perfiles, tarjeta profesional y … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 18 dic, 21:30 | Commit [`5b3d9a5`](https://github.com/juanpa2191/Vet-schedule/commit/5b3d9a5f5a78a53cf32d4614896d6e4ccce47b1f) Ids UUID v7 en las tablas del dominio (ADR-0014) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 18 dic, 22:33 | Abrió el PR [#1 UUID v7 en todas las tablas de datos (ADR-0014)](https://github.com/juanpa2191/Vet-schedule/pull/1) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) |
@@ -75,9 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 12 dic, 23:13 | Commit [`a072c10`](https://github.com/juanpa2191/insumos/commit/a072c1010ad89c4daafc98926446e93274836994) bagde push en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 13 dic, 01:41 | Commit [`3ad9b5c`](https://github.com/juanpa2191/juanpa2191/commit/3ad9b5cc428a5056f077144a55ddd70ee133ae1a) Merge pull request #4 from juanpa2191/fechas-actividad y 1 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
 | 12 dic, 23:28 | Commit [`0bdcbf4`](https://github.com/juanpa2191/insumos/commit/0bdcbf4ffab8f84426bcb8c69555d4ae5208af9f) Compras: lote escrito a mano toma los datos del lote ya recibido y costo… en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| 11 dic, 23:55 | Commit [`5c1eb63`](https://github.com/juanpa2191/insumos/commit/5c1eb63d6a6a0a5bab489e7671235d23246feda2) titulo para movil y mejora en la vista del dashboard en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| 13 dic, 01:40 | Abrió el PR [#4 Actividad: fecha y hora fijas en lugar de "hoy" o "ayer"](https://github.com/juanpa2191/juanpa2191/pull/4) en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) |
-| 11 dic, 23:41 | Commit [`6d216f9`](https://github.com/juanpa2191/insumos/commit/6d216f965696fba9935bbb255bf428422520d8f5) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

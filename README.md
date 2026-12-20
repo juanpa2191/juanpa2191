@@ -66,6 +66,7 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 19 dic, 03:26 | Commit [`8f51876`](https://github.com/juanpa2191/Vet-schedule/commit/8f51876107968123fa2e879b8f6fe325afb7da60) feat: agenda de citas y cierre de consulta con control (ADR-0013) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 19 dic, 00:48 | Commit [`7d714fb`](https://github.com/juanpa2191/Vet-schedule/commit/7d714fbfcadf08c77a6cd724832baaf0a042bf2e) ADR-0009: base de la historia clínica en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 19 dic, 02:12 | Commit [`59e744e`](https://github.com/juanpa2191/Vet-schedule/commit/59e744e236e3b4fe4af7bd090e776449283c56f8) feat: vacunación y fórmula médica en PDF (ADR-0011, ADR-0012) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 19 dic, 00:08 | Commit [`24dae45`](https://github.com/juanpa2191/Vet-schedule/commit/24dae457e9ba9207614eff7d4eda484ab3eb929a) ADR-0006: catálogos de especies, razas y vacunas en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
@@ -77,7 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 15 dic, 01:01 | Commit [`38876bf`](https://github.com/juanpa2191/insumos/commit/38876bf847491065abb995a7d019210206def5e9) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 12 dic, 23:13 | Commit [`a072c10`](https://github.com/juanpa2191/insumos/commit/a072c1010ad89c4daafc98926446e93274836994) bagde push en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 13 dic, 01:41 | Commit [`3ad9b5c`](https://github.com/juanpa2191/juanpa2191/commit/3ad9b5cc428a5056f077144a55ddd70ee133ae1a) Merge pull request #4 from juanpa2191/fechas-actividad y 1 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
-| 12 dic, 23:28 | Commit [`0bdcbf4`](https://github.com/juanpa2191/insumos/commit/0bdcbf4ffab8f84426bcb8c69555d4ae5208af9f) Compras: lote escrito a mano toma los datos del lote ya recibido y costo… en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

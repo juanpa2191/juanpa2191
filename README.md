@@ -66,6 +66,9 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 22 dic, 16:42 | Commit [`b1d9bae`](https://github.com/juanpa2191/Vet-schedule/commit/b1d9bae73896e5df494b3674d5b2836c841168a8) test(e2e): menos aperturas de la app sin sesión (límite de intentos por … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
+| 22 dic, 07:57 | Commit [`1bf4cff`](https://github.com/juanpa2191/Vet-schedule/commit/1bf4cffeaf0009e602fa5c9484d365b8aa7bb7c3) docs: ADR-0015 varias clínicas (propuesto) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
+| 22 dic, 11:12 | Commit [`d019dcd`](https://github.com/juanpa2191/Vet-schedule/commit/d019dcd66854c804dfee53c37a2a1bb8406af6c5) fix(ci): fija mysql2 en 3.27.0 (aviso alto GHSA-f763-mv98-7rv9) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 19 dic, 03:26 | Commit [`8f51876`](https://github.com/juanpa2191/Vet-schedule/commit/8f51876107968123fa2e879b8f6fe325afb7da60) feat: agenda de citas y cierre de consulta con control (ADR-0013) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 19 dic, 00:48 | Commit [`7d714fb`](https://github.com/juanpa2191/Vet-schedule/commit/7d714fbfcadf08c77a6cd724832baaf0a042bf2e) ADR-0009: base de la historia clínica en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 19 dic, 02:12 | Commit [`59e744e`](https://github.com/juanpa2191/Vet-schedule/commit/59e744e236e3b4fe4af7bd090e776449283c56f8) feat: vacunación y fórmula médica en PDF (ADR-0011, ADR-0012) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
@@ -75,9 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 18 dic, 22:33 | Abrió el PR [#1 UUID v7 en todas las tablas de datos (ADR-0014)](https://github.com/juanpa2191/Vet-schedule/pull/1) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) |
 | 15 dic, 01:00 | Commit [`c41d693`](https://github.com/juanpa2191/insumos/commit/c41d69354858e892ec76e7fd3ef2744d97861989) Pagos a proveedores: pagos de las facturas de compra con sus soportes en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 | 15 dic, 00:24 | Commit [`5a3f83d`](https://github.com/juanpa2191/insumos/commit/5a3f83db5fd1e9fda1fa9abed91475390f67d5bb) lectura de correo de facturacion en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| 15 dic, 01:01 | Commit [`38876bf`](https://github.com/juanpa2191/insumos/commit/38876bf847491065abb995a7d019210206def5e9) graph en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| 12 dic, 23:13 | Commit [`a072c10`](https://github.com/juanpa2191/insumos/commit/a072c1010ad89c4daafc98926446e93274836994) bagde push en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| 13 dic, 01:41 | Commit [`3ad9b5c`](https://github.com/juanpa2191/juanpa2191/commit/3ad9b5cc428a5056f077144a55ddd70ee133ae1a) Merge pull request #4 from juanpa2191/fechas-actividad y 1 más en [juanpa2191/juanpa2191](https://github.com/juanpa2191/juanpa2191) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

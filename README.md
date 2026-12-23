@@ -66,6 +66,8 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 22 dic, 16:21 | Commit [`be56070`](https://github.com/juanpa2191/Vet-schedule/commit/be560702ca05cefe50779927afac0f44f3324bca) fix(cliente): la renovación de la sesión manda {} y no el texto "null" en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
+| 22 dic, 08:49 | Commit [`953669f`](https://github.com/juanpa2191/Vet-schedule/commit/953669f6658d321dda2c909a3b86d0b70c9bf66d) docs: ADR-0015 aceptado con las cinco decisiones de Juan en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 16:42 | Commit [`b1d9bae`](https://github.com/juanpa2191/Vet-schedule/commit/b1d9bae73896e5df494b3674d5b2836c841168a8) test(e2e): menos aperturas de la app sin sesión (límite de intentos por … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
 | 22 dic, 07:57 | Commit [`1bf4cff`](https://github.com/juanpa2191/Vet-schedule/commit/1bf4cffeaf0009e602fa5c9484d365b8aa7bb7c3) docs: ADR-0015 varias clínicas (propuesto) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 11:12 | Commit [`d019dcd`](https://github.com/juanpa2191/Vet-schedule/commit/d019dcd66854c804dfee53c37a2a1bb8406af6c5) fix(ci): fija mysql2 en 3.27.0 (aviso alto GHSA-f763-mv98-7rv9) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
@@ -76,8 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 18 dic, 22:45 | Commit [`e707b22`](https://github.com/juanpa2191/Vet-schedule/commit/e707b22f6408e3d252a2f0cd8959b1ee34843738) ADR-0005: clínica, alcance por clínica, perfiles, tarjeta profesional y … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 18 dic, 21:30 | Commit [`5b3d9a5`](https://github.com/juanpa2191/Vet-schedule/commit/5b3d9a5f5a78a53cf32d4614896d6e4ccce47b1f) Ids UUID v7 en las tablas del dominio (ADR-0014) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 18 dic, 22:33 | Abrió el PR [#1 UUID v7 en todas las tablas de datos (ADR-0014)](https://github.com/juanpa2191/Vet-schedule/pull/1) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) |
-| 15 dic, 01:00 | Commit [`c41d693`](https://github.com/juanpa2191/insumos/commit/c41d69354858e892ec76e7fd3ef2744d97861989) Pagos a proveedores: pagos de las facturas de compra con sus soportes en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
-| 15 dic, 00:24 | Commit [`5a3f83d`](https://github.com/juanpa2191/insumos/commit/5a3f83db5fd1e9fda1fa9abed91475390f67d5bb) lectura de correo de facturacion en [juanpa2191/insumos](https://github.com/juanpa2191/insumos) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

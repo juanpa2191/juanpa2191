@@ -66,6 +66,9 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 22 dic, 16:15 | Commit [`13b928a`](https://github.com/juanpa2191/Vet-schedule/commit/13b928a575e1eb08743612386c05d32a433756dc) test(e2e): errores de la API en el log del recorrido en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
+| 22 dic, 20:17 | Commit [`3dfbb9d`](https://github.com/juanpa2191/Vet-schedule/commit/3dfbb9dc9ce68f69ed134dbe2c382f7d437b3f19) docs(adr): ADR-0016 inventario aceptado por Juan en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
+| 22 dic, 19:16 | Commit [`677ea7e`](https://github.com/juanpa2191/Vet-schedule/commit/677ea7ea8b3a99b4a31cd086e3eb4634af4c4752) docs(adr): ADR-0016 inventario (propuesto) y fase 9 del plan en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 17:19 | Commit [`e114f9e`](https://github.com/juanpa2191/Vet-schedule/commit/e114f9e816d2c2fd1844a5c874d3bae9213c6af0) fix(auth): abrir la app sin sesión no gasta intentos de ingreso en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 16:07 | Commit [`baff10b`](https://github.com/juanpa2191/Vet-schedule/commit/baff10b372e23940a020453623fc0bd48587fd5e) test(e2e): textos exactos en el detalle del registro clínico en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
 | 22 dic, 21:50 | Commit [`2e64340`](https://github.com/juanpa2191/Vet-schedule/commit/2e64340e795637d834cf8a7d9c23767dff0da871) feat(inventory): fase 9 del inventario (ADR-0016) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
@@ -75,9 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 22 dic, 16:42 | Commit [`b1d9bae`](https://github.com/juanpa2191/Vet-schedule/commit/b1d9bae73896e5df494b3674d5b2836c841168a8) test(e2e): menos aperturas de la app sin sesión (límite de intentos por … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
 | 22 dic, 07:57 | Commit [`1bf4cff`](https://github.com/juanpa2191/Vet-schedule/commit/1bf4cffeaf0009e602fa5c9484d365b8aa7bb7c3) docs: ADR-0015 varias clínicas (propuesto) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 11:12 | Commit [`d019dcd`](https://github.com/juanpa2191/Vet-schedule/commit/d019dcd66854c804dfee53c37a2a1bb8406af6c5) fix(ci): fija mysql2 en 3.27.0 (aviso alto GHSA-f763-mv98-7rv9) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 19 dic, 03:26 | Commit [`8f51876`](https://github.com/juanpa2191/Vet-schedule/commit/8f51876107968123fa2e879b8f6fe325afb7da60) feat: agenda de citas y cierre de consulta con control (ADR-0013) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 19 dic, 00:48 | Commit [`7d714fb`](https://github.com/juanpa2191/Vet-schedule/commit/7d714fbfcadf08c77a6cd724832baaf0a042bf2e) ADR-0009: base de la historia clínica en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 19 dic, 02:12 | Commit [`59e744e`](https://github.com/juanpa2191/Vet-schedule/commit/59e744e236e3b4fe4af7bd090e776449283c56f8) feat: vacunación y fórmula médica en PDF (ADR-0011, ADR-0012) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

@@ -66,6 +66,10 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 22 dic, 15:59 | Commit [`dd020c3`](https://github.com/juanpa2191/Vet-schedule/commit/dd020c3e7d6d565385970b6da6db7679aaeaa3cd) test(e2e): campos por etiqueta con o sin asterisco, sesión con contraseñ… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
+| 22 dic, 16:53 | Commit [`821a919`](https://github.com/juanpa2191/Vet-schedule/commit/821a919a960d9a221119f9d329770fbfc8dadfcf) test(e2e): margen del límite de intentos en el log y 11 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
+| 22 dic, 16:47 | Commit [`821a919`](https://github.com/juanpa2191/Vet-schedule/commit/821a919a960d9a221119f9d329770fbfc8dadfcf) test(e2e): margen del límite de intentos en el log en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
+| 22 dic, 16:24 | Commit [`4261d15`](https://github.com/juanpa2191/Vet-schedule/commit/4261d15df3fca7348448c495b89e1a98e6acf8da) test(e2e): medicamento de la fórmula por su fila en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
 | 22 dic, 16:15 | Commit [`13b928a`](https://github.com/juanpa2191/Vet-schedule/commit/13b928a575e1eb08743612386c05d32a433756dc) test(e2e): errores de la API en el log del recorrido en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
 | 22 dic, 20:17 | Commit [`3dfbb9d`](https://github.com/juanpa2191/Vet-schedule/commit/3dfbb9dc9ce68f69ed134dbe2c382f7d437b3f19) docs(adr): ADR-0016 inventario aceptado por Juan en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 19:16 | Commit [`677ea7e`](https://github.com/juanpa2191/Vet-schedule/commit/677ea7ea8b3a99b4a31cd086e3eb4634af4c4752) docs(adr): ADR-0016 inventario (propuesto) y fase 9 del plan en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
@@ -74,10 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 22 dic, 21:50 | Commit [`2e64340`](https://github.com/juanpa2191/Vet-schedule/commit/2e64340e795637d834cf8a7d9c23767dff0da871) feat(inventory): fase 9 del inventario (ADR-0016) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 16:37 | Commit [`9e197b0`](https://github.com/juanpa2191/Vet-schedule/commit/9e197b0ea47fcd67739b48450d551c973395ab11) test(e2e): una clínica suspendida no deja entrar a su administrador; doc… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
 | 22 dic, 16:21 | Commit [`be56070`](https://github.com/juanpa2191/Vet-schedule/commit/be560702ca05cefe50779927afac0f44f3324bca) fix(cliente): la renovación de la sesión manda {} y no el texto "null" en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
-| 22 dic, 08:49 | Commit [`953669f`](https://github.com/juanpa2191/Vet-schedule/commit/953669f6658d321dda2c909a3b86d0b70c9bf66d) docs: ADR-0015 aceptado con las cinco decisiones de Juan en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 22 dic, 16:42 | Commit [`b1d9bae`](https://github.com/juanpa2191/Vet-schedule/commit/b1d9bae73896e5df494b3674d5b2836c841168a8) test(e2e): menos aperturas de la app sin sesión (límite de intentos por … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
-| 22 dic, 07:57 | Commit [`1bf4cff`](https://github.com/juanpa2191/Vet-schedule/commit/1bf4cffeaf0009e602fa5c9484d365b8aa7bb7c3) docs: ADR-0015 varias clínicas (propuesto) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 22 dic, 11:12 | Commit [`d019dcd`](https://github.com/juanpa2191/Vet-schedule/commit/d019dcd66854c804dfee53c37a2a1bb8406af6c5) fix(ci): fija mysql2 en 3.27.0 (aviso alto GHSA-f763-mv98-7rv9) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

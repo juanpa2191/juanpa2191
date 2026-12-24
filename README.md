@@ -66,6 +66,7 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 23 dic, 07:59 | Commit [`e2844b2`](https://github.com/juanpa2191/Vet-schedule/commit/e2844b2010fd1fb05a6bf499fcc927ca7f9c8a1a) docs(adr): ADR-0017 caja y facturación (propuesto) y fase 10 del plan en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 22:01 | Commit [`7763843`](https://github.com/juanpa2191/Vet-schedule/commit/7763843a5066b24e52902dc7589adce5a234d812) docs(inventory): resultados finales de la fase 9 en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 21:56 | Commit [`d2738a7`](https://github.com/juanpa2191/Vet-schedule/commit/d2738a7f1865fd6e31913e786fb3943c0584645b) fix(inventory): el precio de venta vacío no bloquea guardar un producto en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 15:59 | Commit [`dd020c3`](https://github.com/juanpa2191/Vet-schedule/commit/dd020c3e7d6d565385970b6da6db7679aaeaa3cd) test(e2e): campos por etiqueta con o sin asterisco, sesión con contraseñ… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
@@ -77,7 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 22 dic, 19:16 | Commit [`677ea7e`](https://github.com/juanpa2191/Vet-schedule/commit/677ea7ea8b3a99b4a31cd086e3eb4634af4c4752) docs(adr): ADR-0016 inventario (propuesto) y fase 9 del plan en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 17:19 | Commit [`e114f9e`](https://github.com/juanpa2191/Vet-schedule/commit/e114f9e816d2c2fd1844a5c874d3bae9213c6af0) fix(auth): abrir la app sin sesión no gasta intentos de ingreso en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 22 dic, 16:07 | Commit [`baff10b`](https://github.com/juanpa2191/Vet-schedule/commit/baff10b372e23940a020453623fc0bd48587fd5e) test(e2e): textos exactos en el detalle del registro clínico en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-h49oeb`) |
-| 22 dic, 21:50 | Commit [`2e64340`](https://github.com/juanpa2191/Vet-schedule/commit/2e64340e795637d834cf8a7d9c23767dff0da871) feat(inventory): fase 9 del inventario (ADR-0016) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

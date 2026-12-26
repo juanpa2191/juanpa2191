@@ -66,6 +66,7 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 25 dic, 00:36 | Commit [`80d5d79`](https://github.com/juanpa2191/Vet-schedule/commit/80d5d79b1d87b779b695e02a35cf0a8badd350f4) fix(app): la CSP permite imágenes blob: para mostrar fotos y adjuntos (f… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 21:13 | Commit [`c2ff7e7`](https://github.com/juanpa2191/Vet-schedule/commit/c2ff7e752b8fde2729b4ce095b11703d229e4170) docs(fase 12): ADR-0020 adjuntos, ADR-0021 desparasitación, ADR-0022 sal… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 23:08 | Commit [`562f0c1`](https://github.com/juanpa2191/Vet-schedule/commit/562f0c1d321f83661c015526838273c69723397e) feat(clinical): desparasitación con inventario, recordatorio, cobro y ci… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 20:32 | Commit [`f54163f`](https://github.com/juanpa2191/Vet-schedule/commit/f54163fb86a60cab1e9047c0afb9b74dbe807f33) test(e2e): tope general de /api configurable solo para el recorrido del … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-4apgvi`) |
@@ -77,7 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 23 dic, 18:31 | Commit [`04b506c`](https://github.com/juanpa2191/Vet-schedule/commit/04b506c7d0957c6f9bf0a5ae0325d82cb39b4df1) wip(fase 10): recorrido en navegador de la caja y etiquetas de movimient… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-dj7sep`) |
 | 23 dic, 18:50 | Commit [`109c6f7`](https://github.com/juanpa2191/Vet-schedule/commit/109c6f7ee9384f8d9f028aa666c73f940e65d60e) feat(billing): fase 10, caja y facturación (ADR-0017) con proveedor DIAN… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 23 dic, 18:46 | Commit [`ec4cae9`](https://github.com/juanpa2191/Vet-schedule/commit/ec4cae923d7ea85da9ddf4febf3ccefd2cf68887) wip(fase 10): prueba del cobro y ajuste del recorrido en el importe prop… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-dj7sep`) |
-| 24 dic, 20:38 | Commit [`f54163f`](https://github.com/juanpa2191/Vet-schedule/commit/f54163fb86a60cab1e9047c0afb9b74dbe807f33) test(e2e): tope general de /api configurable solo para el recorrido del … y 6 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

@@ -66,6 +66,9 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 25 dic, 20:56 | Commit [`77d85c8`](https://github.com/juanpa2191/Vet-schedule/commit/77d85c8ce58e267b9046bac7779e6f6298d63fe3) feat(clinical): bandeja de WhatsApp, servidor (fase 13, bloques A a C) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
+| 24 dic, 18:59 | Commit [`e14e7d7`](https://github.com/juanpa2191/Vet-schedule/commit/e14e7d7812e549275f5880a68878a9d5409d01a0) docs(adr): fase 11 propuesta: ADR-0018 recordatorios, ADR-0019 horarios,… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
+| 25 dic, 21:34 | Commit [`cf7974e`](https://github.com/juanpa2191/Vet-schedule/commit/cf7974e74775d909286973c9ee74724659f7d586) docs(fase 13): bandeja de WhatsApp implementada con el proveedor simulad… y 1 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 25 dic, 00:36 | Commit [`80d5d79`](https://github.com/juanpa2191/Vet-schedule/commit/80d5d79b1d87b779b695e02a35cf0a8badd350f4) fix(app): la CSP permite imágenes blob: para mostrar fotos y adjuntos (f… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 21:13 | Commit [`c2ff7e7`](https://github.com/juanpa2191/Vet-schedule/commit/c2ff7e752b8fde2729b4ce095b11703d229e4170) docs(fase 12): ADR-0020 adjuntos, ADR-0021 desparasitación, ADR-0022 sal… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 23:08 | Commit [`562f0c1`](https://github.com/juanpa2191/Vet-schedule/commit/562f0c1d321f83661c015526838273c69723397e) feat(clinical): desparasitación con inventario, recordatorio, cobro y ci… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
@@ -75,9 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 24 dic, 19:47 | Commit [`98c107d`](https://github.com/juanpa2191/Vet-schedule/commit/98c107d2b75eb8656fdd16a05026d4491b4bf4a0) feat(clinical): pantalla de horarios, horas libres y urgencias fuera de … y 2 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-4apgvi`) |
 | 24 dic, 22:39 | Commit [`5ff58c5`](https://github.com/juanpa2191/Vet-schedule/commit/5ff58c55ee2d0ffd12bc8c85a733f3ddfa43e9cd) docs(fase 12): ADR-0020, ADR-0021, ADR-0022 y la propuesta del carnet ac… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 19:08 | Commit [`f18cdac`](https://github.com/juanpa2191/Vet-schedule/commit/f18cdac167a42791045d9058420bf2b0aafca136) docs(adr): fase 11 aceptada por Juan, con horario laboral obligatorio y … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-4apgvi`) |
-| 23 dic, 18:31 | Commit [`04b506c`](https://github.com/juanpa2191/Vet-schedule/commit/04b506c7d0957c6f9bf0a5ae0325d82cb39b4df1) wip(fase 10): recorrido en navegador de la caja y etiquetas de movimient… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-dj7sep`) |
-| 23 dic, 18:50 | Commit [`109c6f7`](https://github.com/juanpa2191/Vet-schedule/commit/109c6f7ee9384f8d9f028aa666c73f940e65d60e) feat(billing): fase 10, caja y facturación (ADR-0017) con proveedor DIAN… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 23 dic, 18:46 | Commit [`ec4cae9`](https://github.com/juanpa2191/Vet-schedule/commit/ec4cae923d7ea85da9ddf4febf3ccefd2cf68887) wip(fase 10): prueba del cobro y ajuste del recorrido en el importe prop… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-dj7sep`) |
 <!--ACTIVITY:END-->
 
 <br>

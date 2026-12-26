@@ -66,6 +66,7 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 25 dic, 20:31 | Commit [`e0f0aa7`](https://github.com/juanpa2191/Vet-schedule/commit/e0f0aa775ee7957464a9842b56d339e62aa95bb0) docs(adr): ADR-0023 aceptado y desglose de la fase 13 (bandeja de WhatsA… y 1 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 25 dic, 20:56 | Commit [`77d85c8`](https://github.com/juanpa2191/Vet-schedule/commit/77d85c8ce58e267b9046bac7779e6f6298d63fe3) feat(clinical): bandeja de WhatsApp, servidor (fase 13, bloques A a C) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 18:59 | Commit [`e14e7d7`](https://github.com/juanpa2191/Vet-schedule/commit/e14e7d7812e549275f5880a68878a9d5409d01a0) docs(adr): fase 11 propuesta: ADR-0018 recordatorios, ADR-0019 horarios,… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 25 dic, 21:34 | Commit [`cf7974e`](https://github.com/juanpa2191/Vet-schedule/commit/cf7974e74775d909286973c9ee74724659f7d586) docs(fase 13): bandeja de WhatsApp implementada con el proveedor simulad… y 1 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
@@ -77,7 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 23 dic, 18:50 | Commit [`61b7709`](https://github.com/juanpa2191/Vet-schedule/commit/61b7709b06dd194c308345cabb86eb562f8e6a00) docs(fase 10): conteos finales de tests en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-dj7sep`) |
 | 24 dic, 19:47 | Commit [`98c107d`](https://github.com/juanpa2191/Vet-schedule/commit/98c107d2b75eb8656fdd16a05026d4491b4bf4a0) feat(clinical): pantalla de horarios, horas libres y urgencias fuera de … y 2 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-4apgvi`) |
 | 24 dic, 22:39 | Commit [`5ff58c5`](https://github.com/juanpa2191/Vet-schedule/commit/5ff58c55ee2d0ffd12bc8c85a733f3ddfa43e9cd) docs(fase 12): ADR-0020, ADR-0021, ADR-0022 y la propuesta del carnet ac… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 24 dic, 19:08 | Commit [`f18cdac`](https://github.com/juanpa2191/Vet-schedule/commit/f18cdac167a42791045d9058420bf2b0aafca136) docs(adr): fase 11 aceptada por Juan, con horario laboral obligatorio y … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-4apgvi`) |
 <!--ACTIVITY:END-->
 
 <br>

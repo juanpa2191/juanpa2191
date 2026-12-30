@@ -66,6 +66,8 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 29 dic, 08:19 | Commit [`d94d710`](https://github.com/juanpa2191/Vet-schedule/commit/d94d710fef155ba369a39262122e1a5a0ddbcd3d) cambios de puertos en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
+| 30 dic, 01:31 | Abrió el PR [#2 Despliegue continuo en el VPS y marca del menú centrada](https://github.com/juanpa2191/Vet-schedule/pull/2) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) |
 | 25 dic, 21:14 | Commit [`ec554bf`](https://github.com/juanpa2191/Vet-schedule/commit/ec554bf0ced289ca38af89c58020ce621683dd27) feat(clinical): bandeja de WhatsApp en pantalla (fase 13, cliente) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 25 dic, 20:56 | Commit [`77d85c8`](https://github.com/juanpa2191/Vet-schedule/commit/77d85c8ce58e267b9046bac7779e6f6298d63fe3) feat(clinical): bandeja de WhatsApp, servidor (fase 13, bloques A a C) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-4jqcfu`) |
 | 25 dic, 20:31 | Commit [`e0f0aa7`](https://github.com/juanpa2191/Vet-schedule/commit/e0f0aa775ee7957464a9842b56d339e62aa95bb0) docs(adr): ADR-0023 aceptado y desglose de la fase 13 (bandeja de WhatsA… y 1 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
@@ -76,8 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 24 dic, 21:13 | Commit [`c2ff7e7`](https://github.com/juanpa2191/Vet-schedule/commit/c2ff7e752b8fde2729b4ce095b11703d229e4170) docs(fase 12): ADR-0020 adjuntos, ADR-0021 desparasitación, ADR-0022 sal… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 23:08 | Commit [`562f0c1`](https://github.com/juanpa2191/Vet-schedule/commit/562f0c1d321f83661c015526838273c69723397e) feat(clinical): desparasitación con inventario, recordatorio, cobro y ci… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 20:32 | Commit [`f54163f`](https://github.com/juanpa2191/Vet-schedule/commit/f54163fb86a60cab1e9047c0afb9b74dbe807f33) test(e2e): tope general de /api configurable solo para el recorrido del … en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-4apgvi`) |
-| 24 dic, 20:11 | Commit [`d0f43dd`](https://github.com/juanpa2191/Vet-schedule/commit/d0f43dd14413e294fccb65bf7f96c5376e1f5efd) feat(clinical): recordatorios al propietario con canal simulado: servido… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-4apgvi`) |
-| 23 dic, 18:50 | Commit [`61b7709`](https://github.com/juanpa2191/Vet-schedule/commit/61b7709b06dd194c308345cabb86eb562f8e6a00) docs(fase 10): conteos finales de tests en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/project-thread-dj7sep`) |
 <!--ACTIVITY:END-->
 
 <br>

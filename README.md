@@ -66,6 +66,7 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 31 dic, 01:38 | Abrió el PR [#3 Actualiza js-yaml: el CI bloqueaba el despliegue](https://github.com/juanpa2191/Vet-schedule/pull/3) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) |
 | 29 dic, 14:37 | Commit [`db6032e`](https://github.com/juanpa2191/Vet-schedule/commit/db6032e22271d196042632b5a5d043357369e53a) feat(client): estándares visuales de la plantilla y punto decimal al esc… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 29 dic, 08:19 | Commit [`d94d710`](https://github.com/juanpa2191/Vet-schedule/commit/d94d710fef155ba369a39262122e1a5a0ddbcd3d) cambios de puertos en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 30 dic, 01:31 | Abrió el PR [#2 Despliegue continuo en el VPS y marca del menú centrada](https://github.com/juanpa2191/Vet-schedule/pull/2) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) |
@@ -77,7 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 25 dic, 21:34 | Commit [`cf7974e`](https://github.com/juanpa2191/Vet-schedule/commit/cf7974e74775d909286973c9ee74724659f7d586) docs(fase 13): bandeja de WhatsApp implementada con el proveedor simulad… y 1 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 25 dic, 00:36 | Commit [`80d5d79`](https://github.com/juanpa2191/Vet-schedule/commit/80d5d79b1d87b779b695e02a35cf0a8badd350f4) fix(app): la CSP permite imágenes blob: para mostrar fotos y adjuntos (f… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic, 21:13 | Commit [`c2ff7e7`](https://github.com/juanpa2191/Vet-schedule/commit/c2ff7e752b8fde2729b4ce095b11703d229e4170) docs(fase 12): ADR-0020 adjuntos, ADR-0021 desparasitación, ADR-0022 sal… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 24 dic, 23:08 | Commit [`562f0c1`](https://github.com/juanpa2191/Vet-schedule/commit/562f0c1d321f83661c015526838273c69723397e) feat(clinical): desparasitación con inventario, recordatorio, cobro y ci… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>

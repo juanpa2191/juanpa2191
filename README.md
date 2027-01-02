@@ -66,6 +66,7 @@ También trabajo con SQL Server y Claude Code.
 <!--ACTIVITY:START-->
 | Cuándo | Qué |
 |---|---|
+| 31 dic 2026, 01:47 | Commit [`02b57d6`](https://github.com/juanpa2191/Vet-schedule/commit/02b57d600135a1be9d7275c6c8779e6605e26eca) Merge pull request #3 from juanpa2191/claude/js-yaml-seguridad y 1 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 31 dic 2026, 01:32 | Commit [`3c36ef4`](https://github.com/juanpa2191/Vet-schedule/commit/3c36ef46587f9e5016e0eaed5f46cb515fe4d9c4) Merge pull request #2 from juanpa2191/claude/despliegue-y-marca-centrada y 2 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 30 dic 2026, 01:38 | Commit [`4d7b994`](https://github.com/juanpa2191/Vet-schedule/commit/4d7b994d5c3df7e749d47823c9b34d2877bb3e0c) test(server): la cita en el pasado no depende de la hora en que corre el… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`claude/despliegue-y-marca-centrada`) |
 | 31 dic 2026, 01:38 | Abrió el PR [#3 Actualiza js-yaml: el CI bloqueaba el despliegue](https://github.com/juanpa2191/Vet-schedule/pull/3) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) |
@@ -77,7 +78,6 @@ También trabajo con SQL Server y Claude Code.
 | 25 dic 2026, 20:31 | Commit [`e0f0aa7`](https://github.com/juanpa2191/Vet-schedule/commit/e0f0aa775ee7957464a9842b56d339e62aa95bb0) docs(adr): ADR-0023 aceptado y desglose de la fase 13 (bandeja de WhatsA… y 1 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 25 dic 2026, 20:56 | Commit [`77d85c8`](https://github.com/juanpa2191/Vet-schedule/commit/77d85c8ce58e267b9046bac7779e6f6298d63fe3) feat(clinical): bandeja de WhatsApp, servidor (fase 13, bloques A a C) en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 | 24 dic 2026, 18:59 | Commit [`e14e7d7`](https://github.com/juanpa2191/Vet-schedule/commit/e14e7d7812e549275f5880a68878a9d5409d01a0) docs(adr): fase 11 propuesta: ADR-0018 recordatorios, ADR-0019 horarios,… en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
-| 25 dic 2026, 21:34 | Commit [`cf7974e`](https://github.com/juanpa2191/Vet-schedule/commit/cf7974e74775d909286973c9ee74724659f7d586) docs(fase 13): bandeja de WhatsApp implementada con el proveedor simulad… y 1 más en [juanpa2191/Vet-schedule](https://github.com/juanpa2191/Vet-schedule) (`main`) |
 <!--ACTIVITY:END-->
 
 <br>
